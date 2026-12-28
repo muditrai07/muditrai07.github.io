@@ -120,6 +120,7 @@ h3 { margin-top: 12px; overflow-wrap: anywhere; font-size: clamp(1.12rem, 1.56vw
 .facts { margin-top: clamp(36px, 5vw, 60px) }
 .facts ul { padding-left: 1.25em; color: var(--body); margin: 18px 0 0 }
 .facts li { padding: 3px 0 3px 4px }
+.facts li::marker { content: "-  " }
 .facts li::marker, .facts a { color: var(--blue) }
 .facts a { text-decoration: underline; text-underline-offset: 3px }
 footer { border-top: 1px solid var(--rule); margin-top: 58px; padding: 24px 0 36px; font-size: .85rem; color: var(--muted) }
