@@ -53,8 +53,8 @@ header { border-bottom: 1px solid var(--rule) }
   align-items: center;
 }
 .bar { min-height: 82px; font-weight: 500; font-size: .95rem }
-.brand { margin-right: auto; font-weight: 550; font-size: 1.1rem; letter-spacing: -.045em; gap: 10px }
-nav { gap: clamp(20px, 3vw, 40px) }
+.brand { font-weight: 550; font-size: 1.1rem; letter-spacing: -.045em; gap: 10px }
+nav { margin-left: auto; gap: clamp(20px, 3vw, 40px) }
 nav a { position: relative; padding-block: 9px }
 nav a[aria-current] { color: var(--blue) }
 nav a[aria-current]::after {
@@ -95,9 +95,10 @@ h1 { font-size: clamp(2.3rem, 4vw, 3.25rem); letter-spacing: -.045em; font-weigh
   line-height: 1.65;
   margin: 16px 0 10px;
 }
-.social { flex-wrap: wrap; gap: clamp(2px, 1vw, 10px); margin-left: -10px }
+.social { margin-left: clamp(16px, 2vw, 26px); margin-right: 12px }
+.social::before { content: ""; height: 24px; width: 1px; background: var(--border); margin-right: 10px }
 .social a { width: 44px; height: 44px; justify-content: center }
-.social svg { width: 23px; height: 23px }
+.social svg { width: 20px; height: 20px }
 .section-heading { flex-wrap: wrap; justify-content: space-between; margin-bottom: 24px; gap: 14px }
 h2 { font-size: clamp(1.4rem, 2.25vw, 1.8rem); letter-spacing: -.035em }
 .scholar, .back { gap: 8px; font-size: .9rem; font-weight: 450 }
@@ -143,11 +144,14 @@ footer { border-top: 1px solid var(--rule); margin-top: 58px; padding: 24px 0 36
 
   footer { margin-top: 32px }
 }
-@media (max-width: 550px) {
-  .brand { font-size: 0; gap: 0 }
-  nav { gap: 5vw }
+@media (max-width: 600px) {
+  .bar { flex-wrap: wrap; padding: 8px 0 2px; row-gap: 2px }
+  .social { order: 1; flex-basis: 100%; margin: 0; justify-content: center; gap: clamp(4px, 4vw, 22px) }
+  .social::before { display: none }
 }
 @media (max-width: 370px) {
+  .brand { font-size: 0; gap: 0 }
+
   nav { gap: 12px }
   .bar { font-size: .8rem }
   #theme { margin-left: 10px; padding-left: 10px }
