@@ -117,6 +117,11 @@ h2 { font-size: clamp(1.4rem, 2.25vw, 1.8rem); letter-spacing: -.035em }
 .paper:hover .arrow { color: var(--blue); transform: translate(2px,-2px) }
 h3 { margin-top: 12px; overflow-wrap: anywhere; font-size: clamp(1.12rem, 1.56vw, 1.3rem); line-height: 1.34; letter-spacing: -.024em; font-weight: 500 }
 .paper p { color: var(--body); font-size: .92rem; line-height: 1.6; margin: 10px 0 0; text-wrap: pretty }
+.facts { margin-top: clamp(36px, 5vw, 60px) }
+.facts ul { padding-left: 1.25em; color: var(--body); margin: 18px 0 0 }
+.facts li { padding: 3px 0 3px 4px }
+.facts li::marker, .facts a { color: var(--blue) }
+.facts a { text-decoration: underline; text-underline-offset: 3px }
 footer { border-top: 1px solid var(--rule); margin-top: 58px; padding: 24px 0 36px; font-size: .85rem; color: var(--muted) }
 @media (max-width: 960px) {
   .wrap { width: 90% }
